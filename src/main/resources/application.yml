@@ -24,12 +24,5 @@ spring:
   flyway:
     enabled: true
     locations: classpath:db/migration
-error:
-  handling:
-    http-status-in-json-response: true
-    exception-logging: NO_LOGGING
-    full-stacktrace-http-statuses: 5xx
-    log-levels:
-      5xx: ERROR
 springdoc:
   pathsToMatch: /
