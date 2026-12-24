@@ -1,4 +1,4 @@
-package dev.saswat.devpilot;
+package dev.saswat.devpilot.home;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;

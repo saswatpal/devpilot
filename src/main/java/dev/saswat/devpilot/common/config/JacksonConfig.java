@@ -1,4 +1,4 @@
-package dev.saswat.devpilot.config;
+package dev.saswat.devpilot.common.config;
 
 import org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer;
 import org.springframework.context.annotation.Bean;
