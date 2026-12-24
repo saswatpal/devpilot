@@ -24,8 +24,29 @@ spring:
   flyway:
     enabled: true
     locations: classpath:db/migration
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: ${GITHUB_CLIENT_ID:}
+            client-secret: ${GITHUB_CLIENT_SECRET}
+            scope: read:user,repo
+        provider:
+          github:
+            user-name-attribute: id
+
+server:
+  servlet:
+    session:
+      timeout: 7d
+      cookie:
+        name: DEVPILOT_SESSION
+        http-only: true
+        same-site: lax
 
 app:
+  frontend-url: ${FRONTEND_URL:http://localhost:3000}
   token-encryptor-password: ${TOKEN_ENCRYPTOR_PASSWORD:devpilot-local-encrypt-key-change-me}
   token-encryptor-salt: ${TOKEN_ENCRYPTOR_SALT:deadbeefcafebabe}
 
